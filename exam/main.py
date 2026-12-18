@@ -6,11 +6,12 @@ from pathlib import Path
 from pipeline import add_order_size_tag, run_pipeline
 
 # Core pipeline constants (single source of truth)
+BASE_DIR = Path(__file__).resolve().parent
 DDOF = 1  # Sample std (N - 1), passed explicitly to both NumPy and pandas
 CHUNK_SIZE = 2000
-DEFAULT_INPUT = Path("data/farma_orders_batch1.csv")
-OUTPUT_FILE = Path("output/results.json")
-CHART_FILE = Path("output/order_chart.png")
+DEFAULT_INPUT = BASE_DIR / "data" / "farma_orders_batch1.csv"
+OUTPUT_FILE = BASE_DIR / "output" / "results.json"
+CHART_FILE = BASE_DIR / "output" / "order_chart.png"
 
 # Plain list of transformation functions applied to each validated DataFrame chunk.
 # To extend the pipeline, append any `df -> df` function here.
@@ -20,7 +21,11 @@ STEPS = [
 
 
 def main():
-    input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_INPUT
+    if len(sys.argv) > 1:
+        arg_path = Path(sys.argv[1])
+        input_path = arg_path if arg_path.exists() else BASE_DIR / arg_path
+    else:
+        input_path = DEFAULT_INPUT
 
     run_summary, state = run_pipeline(
         csv_path=input_path,

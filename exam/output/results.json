@@ -3,7 +3,7 @@
   "runs": [
     {
       "input_file": "data/farma_orders_batch1.csv",
-      "timestamp_utc": "2026-12-18T07:40:09Z",
+      "timestamp_utc": "2026-12-18T08:10:33Z",
       "ddof": 1,
       "chunk_size": 2000,
       "steps": [
@@ -20,7 +20,7 @@
         "missing_field": 165,
         "non_numeric_or_non_finite": 177
       },
-      "reject_log": "output/rejected_farma_orders_batch1.jsonl",
+      "reject_log": "/Users/arseniy/Exam.py/exam/output/rejected_farma_orders_batch1.jsonl",
       "total_amount_usd": 2278829.96,
       "global_exact_mean_usd": 95.229,
       "global_exact_std_usd": 58.4247,
@@ -60,7 +60,7 @@
     },
     {
       "input_file": "data/farma_orders_batch2.csv",
-      "timestamp_utc": "2026-12-18T07:40:09Z",
+      "timestamp_utc": "2026-12-18T08:10:33Z",
       "ddof": 1,
       "chunk_size": 2000,
       "steps": [
@@ -77,7 +77,7 @@
         "missing_field": 86,
         "non_numeric_or_non_finite": 89
       },
-      "reject_log": "output/rejected_farma_orders_batch2.jsonl",
+      "reject_log": "/Users/arseniy/Exam.py/exam/output/rejected_farma_orders_batch2.jsonl",
       "total_amount_usd": 1354360.84,
       "global_exact_mean_usd": 94.0724,
       "global_exact_std_usd": 55.1618,
