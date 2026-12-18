@@ -36,3 +36,6 @@ Thumbs.db
 *.swp
 *.swo
 *~
+
+# Temporary files
+*.tmp

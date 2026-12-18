@@ -1,0 +1,153 @@
+{
+  "ddof": 1,
+  "runs": [
+    {
+      "input_file": "data/farma_orders_batch1.csv",
+      "timestamp_utc": "2026-12-18T07:40:09Z",
+      "ddof": 1,
+      "chunk_size": 2000,
+      "steps": [
+        "add_order_size_tag"
+      ],
+      "total_rows": 25000,
+      "valid_rows": 23930,
+      "rejected_rows": 1070,
+      "rejection_counts": {
+        "invalid_range": 181,
+        "invalid_status": 198,
+        "invalid_timestamp": 184,
+        "malformed_row": 165,
+        "missing_field": 165,
+        "non_numeric_or_non_finite": 177
+      },
+      "reject_log": "output/rejected_farma_orders_batch1.jsonl",
+      "total_amount_usd": 2278829.96,
+      "global_exact_mean_usd": 95.229,
+      "global_exact_std_usd": 58.4247,
+      "chunk_level_median_summary_usd": {
+        "basis": "chunk_level_approximate",
+        "chunks_counted": 13,
+        "median_of_chunk_medians": 80.62
+      },
+      "max_numpy_pandas_std_diff": 0.0,
+      "by_chain": {
+        "BioPharm": {
+          "count": 3145,
+          "sum_usd": 298817.72,
+          "mean_usd": 95.0136
+        },
+        "FarmaCentral": {
+          "count": 6757,
+          "sum_usd": 532620.82,
+          "mean_usd": 78.825
+        },
+        "HealthBridge": {
+          "count": 4116,
+          "sum_usd": 568680.58,
+          "mean_usd": 138.1634
+        },
+        "MediPlus": {
+          "count": 5146,
+          "sum_usd": 573589.53,
+          "mean_usd": 111.4632
+        },
+        "VitaCare": {
+          "count": 4766,
+          "sum_usd": 305121.31,
+          "mean_usd": 64.0204
+        }
+      }
+    },
+    {
+      "input_file": "data/farma_orders_batch2.csv",
+      "timestamp_utc": "2026-12-18T07:40:09Z",
+      "ddof": 1,
+      "chunk_size": 2000,
+      "steps": [
+        "add_order_size_tag"
+      ],
+      "total_rows": 15000,
+      "valid_rows": 14397,
+      "rejected_rows": 603,
+      "rejection_counts": {
+        "invalid_range": 110,
+        "invalid_status": 107,
+        "invalid_timestamp": 111,
+        "malformed_row": 100,
+        "missing_field": 86,
+        "non_numeric_or_non_finite": 89
+      },
+      "reject_log": "output/rejected_farma_orders_batch2.jsonl",
+      "total_amount_usd": 1354360.84,
+      "global_exact_mean_usd": 94.0724,
+      "global_exact_std_usd": 55.1618,
+      "chunk_level_median_summary_usd": {
+        "basis": "chunk_level_approximate",
+        "chunks_counted": 8,
+        "median_of_chunk_medians": 80.9975
+      },
+      "max_numpy_pandas_std_diff": 0.0,
+      "by_chain": {
+        "BioPharm": {
+          "count": 1856,
+          "sum_usd": 177072.52,
+          "mean_usd": 95.4055
+        },
+        "FarmaCentral": {
+          "count": 4079,
+          "sum_usd": 319965.15,
+          "mean_usd": 78.4421
+        },
+        "HealthBridge": {
+          "count": 2410,
+          "sum_usd": 318741.77,
+          "mean_usd": 132.258
+        },
+        "MediPlus": {
+          "count": 3091,
+          "sum_usd": 347515.04,
+          "mean_usd": 112.428
+        },
+        "VitaCare": {
+          "count": 2961,
+          "sum_usd": 191066.36,
+          "mean_usd": 64.5276
+        }
+      }
+    }
+  ],
+  "cumulative": {
+    "total_rows": 40000,
+    "valid_rows": 38327,
+    "rejected_rows": 1673,
+    "total_amount_usd": 3633190.8,
+    "mean_order_amount_usd": 94.7946,
+    "by_chain": {
+      "BioPharm": {
+        "count": 5001,
+        "sum_usd": 475890.24,
+        "mean_usd": 95.159
+      },
+      "FarmaCentral": {
+        "count": 10836,
+        "sum_usd": 852585.97,
+        "mean_usd": 78.6809
+      },
+      "HealthBridge": {
+        "count": 6526,
+        "sum_usd": 887422.35,
+        "mean_usd": 135.9826
+      },
+      "MediPlus": {
+        "count": 8237,
+        "sum_usd": 921104.57,
+        "mean_usd": 111.8252
+      },
+      "VitaCare": {
+        "count": 7727,
+        "sum_usd": 496187.67,
+        "mean_usd": 64.2148
+      }
+    }
+  }
+}
